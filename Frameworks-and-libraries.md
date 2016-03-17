@@ -4,7 +4,7 @@
 * front/back-end messaging: [Socket.io](http://socket.io)
 * Package manager: [npm](https://www.npmjs.com), [bower](http://bower.io) (if needed)
 * Back-end: [node](https://nodejs.org/en/)
-* Build tool: [gulp w/ babel](http://gulpjs.com)
+* Build tool: [gulp](http://gulpjs.com) [babel](https://babeljs.io)
 * IDE: [Webstorm](https://www.jetbrains.com/webstorm/)
 * HTTP requests: [Request](https://github.com/request/request)
 * Testing: [Karma](https://karma-runner.github.io/0.13/index.html)
