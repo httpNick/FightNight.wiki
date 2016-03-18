@@ -11,5 +11,6 @@
 * Database: [MongoDB](https://www.mongodb.org)
 
 ### Global Libraries
+These need to be installed per machine using **npm i -g** 
 * Gulp
 * Bower
