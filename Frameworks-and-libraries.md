@@ -9,3 +9,7 @@
 * HTTP requests: [Request](https://github.com/request/request)
 * Testing: [Karma](https://karma-runner.github.io/0.13/index.html)
 * Database: [MongoDB](https://www.mongodb.org)
+
+### Global Libraries
+* Gulp
+* Bower
